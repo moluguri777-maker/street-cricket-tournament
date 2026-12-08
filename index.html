@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Street Cricket Tournament</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<!-- Welcome Popup -->
+<div id="welcomeModal" class="modal">
+
+    <div class="modal-content">
+
+        <!-- Step 1: Nickname -->
+        <div id="step1">
+
+            <p class="step-label">STEP 1 OF 2</p>
+
+            <h2>Welcome to Street Cricket! 🏏</h2>
+
+            <p>Let's get to know you.</p>
+
+            <label for="nickname">What should we call you?</label>
+
+            <input
+                type="text"
+                id="nickname"
+                placeholder="Enter your nickname"
+                maxlength="30"
+            >
+
+            <button id="continueBtn">Continue →</button>
+
+        </div>
+
+
+        <!-- Step 2: Favourite Team -->
+        <div id="step2" class="hidden">
+
+            <p class="step-label">STEP 2 OF 2</p>
+
+            <h2>Choose your favourite team!</h2>
+
+            <p>Which team are you supporting?</p>
+
+            <label for="favouriteTeam">Select your team</label>
+
+            <select id="favouriteTeam">
+                <option value="">Choose a team</option>
+            </select>
+
+            <button id="finishBtn">Let's Go! 🏏</button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+    <header>
+        <h1>Street Cricket Tournament</h1>
+        <p>Season 2026 | Points Table</p>
+    </header>
+
+    <main>
+        <section class="leaderboard">
+            <h2>Points Table</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Team</th>
+                        <th>MP</th>
+                        <th>W</th>
+                        <th>L</th>
+                        <th>T</th>
+                        <th>Points</th>
+                        <th>Run Difference</th>
+                    </tr>
+                </thead>
+
+                <tbody id="pointsTableBody">
+                    <!-- JavaScript will insert rows here -->
+                </tbody>
+            </table>
+        </section>
+
+        
+        <section class="match-results">
+            <h2>Match Results</h2>
+        
+            <div id="matchResultsContainer">
+                <!-- JavaScript will insert match results here -->
+            </div>
+        </section>
+
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

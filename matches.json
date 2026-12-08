@@ -1,0 +1,68 @@
+
+{
+  "teams": [
+    "Thunder Strikers",
+    "Royal Challengers",
+    "Super Kings",
+    "Power Hitters",
+    "Rising Stars"
+  ],
+  "matches": [
+    {
+      "matchId": 1,
+      "team1": "Thunder Strikers",
+      "team2": "Royal Challengers",
+      "score1": 85,
+      "score2": 70
+    },
+    {
+      "matchId": 2,
+      "team1": "Super Kings",
+      "team2": "Power Hitters",
+      "score1": 90,
+      "score2": 90
+    },
+    {
+      "matchId": 3,
+      "team1": "Thunder Strikers",
+      "team2": "Super Kings",
+      "score1": 65,
+      "score2": 80
+    },
+    {
+      "matchId": 4,
+      "team1": "Royal Challengers",
+      "team2": "Power Hitters",
+      "score1": 100,
+      "score2": 75
+    },
+    {
+      "matchId": 5,
+      "team1": "Thunder Strikers",
+      "team2": "Power Hitters",
+      "score1": 95,
+      "score2": 60
+    },
+    {
+      "matchId": 6,
+      "team1": "Royal Challengers",
+      "team2": "Super Kings",
+      "score1": 70,
+      "score2": 85
+    },
+    {
+      "matchId": 7,
+      "team1": "Super Kings",
+      "team2": "Power Hitters",
+      "score1": 88,
+      "score2": 78
+    },
+    {
+      "matchId": 8,
+      "team1": "Thunder Strikers",
+      "team2": "Royal Challengers",
+      "score1": 72,
+      "score2": null
+    }
+  ]
+}
