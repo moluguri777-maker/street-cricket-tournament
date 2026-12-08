@@ -47,7 +47,7 @@ street-cricket/
 1. Clone the repository:
 
    ```bash
-   git clone <YOUR_GITHUB_REPOSITORY_URL>
+   git clone https://github.com/moluguri777-maker/street-cricket-tournament.git
    ```
 
 2. Open the project folder in Visual Studio Code.
@@ -88,13 +88,16 @@ The JSON file contains:
 - Eight match records.
 - One incomplete match with a missing score.
 
-The application reads the JSON file dynamically. Match statistics and the points table are recalculated whenever the match data changes, without requiring changes to the JavaScript calculation logic.
+The incomplete match uses a `null` value for the missing score. It is displayed as "No Data" and excluded from all team statistics.
+
+The application fetches match data from `matches.json` whenever the page loads. Updating the JSON file automatically updates the match results and points table on the next page load, without requiring changes to the JavaScript calculation logic.
 
 ## 🤖 AI Tools Used
 
 **ChatGPT**
 
 Used as an assistance tool during development for:
+
 - Understanding and debugging JavaScript logic.
 - Implementing the points table and sorting functionality.
 - Improving the responsive design.
@@ -117,12 +120,8 @@ I also tested the team with no matches to ensure its statistics display "No Data
 
 The application uses CSS media queries to adapt to smaller screens. The points table supports horizontal scrolling on mobile devices, while match result cards adjust to the available screen width.
 
-## 🔗 Live Demo
-
-[Add your GitHub Pages deployment URL here]
-
 ## 👩‍💻 Author
 
-**Pranitha Moluguri**
+**Moluguri Pranitha **
 
 B.Tech – Engineering Physics, IIT Patna (2022–2026)
